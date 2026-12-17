@@ -1,6 +1,6 @@
 # Joyce Yu
 
-AI product manager in Singapore. At work I design enterprise AI agents for regulated finance. On my own time I build small products and tools, mostly with AI coding agents. This page is the log of those.
+AI product manager in Singapore. At work I build a general-purpose AI agent platform for teams and the agents that run on it. On my own time I build small products and tools, mostly with AI coding agents. This page is the log of those.
 
 ## Build log
 
@@ -18,4 +18,4 @@ Newest first. I add a row when something ships or gets used.
 ## Also
 
 - Co-founder of CSAIA, the China-Singapore AI Association: a community of 1,000+ AI builders, founders and investors.
-- [LinkedIn](https://www.linkedin.com/in/joyce-926896290)
+- [LinkedIn](https://www.linkedin.com/in/joyce-yu-926896290)
